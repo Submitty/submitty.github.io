@@ -110,8 +110,8 @@ ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
 `
 1. Enter file location for ssh key. (ex: /home/submitty_daemon/.ssh/id_github)
 1. Enter a passphrase for the SSH key.
-1. Add the key to the ssh-agent. (See [GitHub's guide](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#adding-your-ssh-key-to-the-ssh-agent) 
-   on setting up ssh-agent to start on login).
+1. Add the key to the ssh-agent. (See [GitHub's guide](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#adding-your-ssh-key-to-the-ssh-agent)
+   on starting ssh-agent and adding the key).
 1. Add the SSH key to your Github/Gitlab/etc account.
 
 Then, for a given assignment, you'll want to set the base of the URL to be
