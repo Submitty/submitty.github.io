@@ -64,8 +64,8 @@ VirtualBox.*
 
 ## Windows / Linux Dual Boot Guide
 
-If you plan to use a Windows computer to work on submitty we recommend dual booting a Linux distro 
-due to issues with WSL2 and Hyper-V / Windows hypervisor. Generally we would recommend using either 
+If you plan to use a Windows computer to work on Submitty we recommend dual booting a Linux distro 
+due to issues with WSL2 and Hyper-V / Windows hypervisor. Generally we recommend either 
 [Ubuntu](https://ubuntu.com/download/desktop) or [Fedora](https://fedoraproject.org/kde/download/) 
 but you are free to use whatever distro you want as long as you can follow the installation 
 instructions for the developer environment.
@@ -78,14 +78,14 @@ instructions for the developer environment.
 
 ***Installation Instructions:***
 
-1. Inside settings check if BitLocker is enabled, if so disable it and decrypt your storage device.
+1. Inside settings, check if BitLocker is enabled. If so disable it and decrypt your storage device.
 
 2. Enter your BIOS. 
 
-3. Return to Windows and install your distro of choice.
+3. Return to Windows and download the iso for your distro.
 
 4. Install and use either [Rufus](https://rufus.ie/en/) or [balenaEtcher](https://etcher.balena.io/)
-   to flash your distro onto the Flash Drive. If you are using rufus, verify that the automatically 
+   to flash your distro onto the Flash Drive. If you are using Rufus, verify that the automatically 
    selected settings are correct for your distro.
 
 5. Plug in the Flash Drive, enter your BIOS/boot menu and boot into the Flash Drive.
