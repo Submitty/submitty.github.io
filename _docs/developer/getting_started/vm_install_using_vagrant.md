@@ -65,10 +65,8 @@ VirtualBox.*
 ## Windows / Linux Dual Boot Guide
 
 If you plan to use a Windows computer to work on Submitty we recommend dual booting a Linux distro 
-due to issues with WSL2 and Hyper-V / Windows hypervisor. Generally we recommend either 
-[Ubuntu](https://ubuntu.com/download/desktop) or [Fedora](https://fedoraproject.org/kde/download/) 
-but you are free to use whatever distro you want as long as you can follow the installation 
-instructions for the developer environment.
+due to issues with WSL2 and Hyper-V / Windows hypervisor. we recommend either 
+[Ubuntu](https://ubuntu.com/download/desktop) or [Fedora](https://fedoraproject.org/kde/download/) as your Linux distro.
 
 ***Pre-Installation Checklist:***
 
@@ -82,7 +80,7 @@ instructions for the developer environment.
 
 2. Enter your BIOS. 
 
-3. Return to Windows and download the iso for your distro.
+3. Return to Windows and download the ISO for your distro.
 
 4. Install and use either [Rufus](https://rufus.ie/en/) or [balenaEtcher](https://etcher.balena.io/)
    to flash your distro onto the Flash Drive. If you are using Rufus, verify that the automatically 
