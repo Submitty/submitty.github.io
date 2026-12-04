@@ -65,7 +65,7 @@ VirtualBox.*
 ## Windows / Linux Dual Boot Guide
 
 If you plan to use a Windows computer to work on Submitty we recommend dual booting a Linux distro 
-due to issues with WSL2 and Hyper-V / Windows hypervisor. we recommend either 
+due to issues with WSL2 and Hyper-V / Windows hypervisor. We recommend either 
 [Ubuntu](https://ubuntu.com/download/desktop) or [Fedora](https://fedoraproject.org/kde/download/) as your Linux distro.
 
 ***Pre-Installation Checklist:***
