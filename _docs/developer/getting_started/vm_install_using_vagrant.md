@@ -50,12 +50,46 @@ VirtualBox.*
    platform and prevent VirtualBox from working correctly. It is recommended to not install
    or use WSL2 alongside VirtualBox for now. However, some Submitty developers have reported no issues using both WSL2 and VirtualBox.*
 
+   ***NOTE:***  Due to issues with WSL2 and Hyper-V / Windows hypervisor, 
+   **we highly recommend Windows users to dual boot a Linux operating system.**
+
 5. The complete installation process could take an hour or more and 
    will probably fail if paused or interrupted.  Make
    sure your internet connection is strong and consistent.  You'll
    probably want to plug in your laptop power cord.  Check your
    computer settings and make sure the machine does not hibernate or
    go to sleep during installation.
+
+---
+
+## Windows / Linux Dual Boot Guide
+
+If you plan to use a Windows computer to work on Submitty we recommend dual booting a Linux distro 
+due to issues with WSL2 and Hyper-V / Windows hypervisor. We recommend either 
+[Ubuntu](https://ubuntu.com/download/desktop) or [Fedora](https://fedoraproject.org/kde/download/) as your Linux distro.
+
+***Pre-Installation Checklist:***
+
+1. We recommend you set aside at least a few hours to account for unforeseen troubleshooting.
+
+2. You will need an 8GB USB Flash Drive and 128GB of available storage.
+
+***Installation Instructions:***
+
+1. Inside settings, check if BitLocker is enabled. If so disable it and decrypt your storage device.
+
+2. Enter your BIOS. 
+
+3. Return to Windows and download the ISO for your distro.
+
+4. Install and use either [Rufus](https://rufus.ie/en/) or [balenaEtcher](https://etcher.balena.io/)
+   to flash your distro onto the Flash Drive. If you are using Rufus, verify that the automatically 
+   selected settings are correct for your distro.
+
+5. Plug in the Flash Drive, enter your BIOS/boot menu and boot into the Flash Drive.
+
+6. Once you have successfully booted into your distro, install it using the dual boot option and 
+   allocate at least 128GB of space.
 
 ---
 
