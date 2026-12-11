@@ -101,7 +101,7 @@ then `submitty_daemon` will substitute in the full absolute path
 If you're using external repos and websites unconnected to Submitty, then you'll need to setup `submitty_daemon` to
 have access to those repos via SSH. Instructions for adding an SSH key to your account is available for 
 [Github](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/) and 
-[Gitlab](https://docs.gitlab.com/ee/ssh/). The gist of these is as follows for Linux (focusing on Github):
+[Gitlab](https://docs.gitlab.com/user/ssh/). The gist of these is as follows for Linux (focusing on Github):
 
 1. Login to the submitty_daemon user.
 1. Open a terminal and generate a new SSH key:
