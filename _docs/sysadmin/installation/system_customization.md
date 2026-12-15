@@ -199,9 +199,12 @@ post_max_size
 upload_max_filesize
 ```
 
-We have found that a value of `200M` for both variables has been
-appropriate, specifically for bulk uploading of scanned paper exams
-for online grading.
+We have found that `upload_max_filesize = 200M` and `post_max_size = 250M`
+have been appropriate, specifically for bulk uploading of scanned paper exams
+for online grading. Make sure `post_max_size` is strictly larger than
+`upload_max_filesize` (see the
+[PHP documentation](https://www.php.net/manual/en/ini.core.php#ini.post-max-size))
+so multipart/form-data overhead does not cause uploads near the limit to fail.
 
 And restart apache:
 
