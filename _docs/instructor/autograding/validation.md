@@ -26,6 +26,15 @@ redirect_from:
 
   _NOTE: simple wildcards allowed_
 
+* **field:** ``"one_of"``
+  **type:** _boolean_
+  **default value:** ``false``
+
+  For the ``"fileExists"`` method, this controls how an array in
+  ``"actual_file"`` is checked. When ``true``, validation succeeds if at
+  least one listed filename or wildcard pattern matches a readable file.
+  When omitted or ``false``, every listed filename or pattern must match.
+
 
 * **field:** ``"expected_file"``  
   **type:** _string_ or _array of strings_   
@@ -84,6 +93,10 @@ redirect_from:
 ### Validation Methods
 
   * These methods only require an ``"actual_file"``:
+
+     * ``"fileExists"`` - Checks that the specified file or files exist.
+       For an array of files, set ``"one_of": true`` to pass when any one
+       listed file exists; by default, all listed files must exist.
 
      * ``"warnIfNotEmpty"`` - Will throw a warning, but not cause the test to
        fail if the specified file is not empty
