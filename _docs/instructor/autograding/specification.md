@@ -203,6 +203,15 @@ executables.
   **type:** _string_ or _array of strings_  
   **REQUIRED** for ``"file_check"`` and ``"execution"`` types
 
+* **field:** ``"one_of"``
+  **type:** _boolean_
+  **default value:** ``false``
+
+  For a ``"FileCheck"`` testcase with multiple ``"actual_file"`` entries,
+  set this to ``true`` to pass when at least one listed file exists. By
+  default, all listed files must exist. See [Validation](/instructor/autograding/validation#validation-methods)
+  for the ``"fileExists"`` method.
+
 
 * **field:** ``"executable_name"``  
   **type:** _string_ or _array of strings_  
