@@ -620,19 +620,19 @@ certificate.  If your browser complains about the security, please head to
 ---
 
 ## Increasing VM Resources
-If you find that the VM is running slowly, you can increase the resources allocated to it. By default the VM is allocated 2GB of RAM and 2 CPUs. You can increase these values by setting the `VM_MEMORY` and `VM_CPUS` environment variables before running `vagrant up`. For example, to allocate 4GB of RAM and 4 CPUs, you can run:
+If you find that the VM is running slowly, you can increase the resources allocated to it. By default the VM is allocated 4GB of RAM and 4 CPUs. You can increase these values by setting the `VM_MEMORY` and `VM_CPUS` environment variables before running `vagrant up`. For example, to allocate 8GB of RAM and 6 CPUs, you can run:
 
 For Linux and Mac:
 ```sh
-export VM_MEMORY=4096
-export VM_CPUS=4
+export VM_MEMORY=8192
+export VM_CPUS=6
 vagrant up
 ```
 
 For Windows with `cmd`:
 ```sh
-SET VM_MEMORY=4096
-SET VM_CPUS=4
+SET VM_MEMORY=8192
+SET VM_CPUS=6
 vagrant up
 ```
-If your system has 8GB of RAM it is recommended to set `VM_MEMORY` to 4096 (4GB) and `VM_CPUS` to 2 or 4. If your system has more RAM, you can increase these values further, but be careful not to allocate too much RAM as it may cause your host system to become unresponsive.
+If your system has 8GB of RAM, the default of 4GB is already a good choice, so no change is needed; you may lower `VM_CPUS` to 2 if your computer has few CPU cores. If your system has more RAM, you can increase these values further, but do not give the VM more than about half of your total RAM, or your host computer may become slow or unresponsive.
