@@ -8,19 +8,21 @@ you will need to have PHP installed on your host machine first.
 
 ### Linux & WSL:
 
-*These commands install PHP 8.2 and its extensions.*
+*These commands install PHP 8.3 and its extensions.*
 
 ```bash
 sudo apt-get update
-sudo apt-get install -y php8.2 php8.2-curl php8.2-xml php8.2-mbstring
+sudo apt-get install -y php8.3 php8.3-curl php8.3-xml php8.3-mbstring
 ```
 
-*On Ubuntu, you may need to add the PHP PPA for certain versions of PHP.*
+*On Ubuntu, if PHP 8.3 packages are unavailable, add the PHP PPA below and then rerun the install command above.*
 
 ```bash
 sudo add-apt-repository ppa:ondrej/php
 sudo apt update
 ```
+
+On Debian, if PHP 8.3 packages are unavailable, follow the [Sury PHP repository setup instructions](https://packages.sury.org/php/README.txt), then rerun the install command above. Submitty's setup uses this third-party repository.
 
 ### MacOS
 
@@ -33,11 +35,11 @@ default.
 
 ### Windows
 
-Download [php 8.2](https://windows.php.net/download/) as a zip file under the thread safe category. Then extract the contents of the zip to a folder, and add the path to that folder to your path system variable. It's suggested that one extracts the contents of the zip to a folder called `php`, which can be put at `C:\php` for simplicity. You can then add `C:\php` to your path system environment variable.
+Download [php 8.3](https://www.php.net/downloads.php?os=windows&osvariant=windows-downloads&version=8.3) as a zip file under the thread safe category. Then extract the contents of the zip to a folder, and add the path to that folder to your path system variable. It's suggested that one extracts the contents of the zip to a folder called `php`, which can be put at `C:\php` for simplicity. You can then add `C:\php` to your path system environment variable.
 
 ------------- 
 
-Verify you have PHP installed correctly, submitty requires at least version 8.2
+Verify you have PHP installed correctly. Submitty's current setup uses PHP 8.3.
 
 ```bash
 php -v
