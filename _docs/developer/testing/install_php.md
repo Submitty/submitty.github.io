@@ -8,14 +8,14 @@ you will need to have PHP installed on your host machine first.
 
 ### Linux & WSL:
 
-*These commands install PHP 8.2 and its extensions. If your distro cannot find these packages, you may need to add the PHP PPA below first.*
+*These commands install PHP 8.2 and its extensions.*
 
 ```bash
 sudo apt-get update
 sudo apt-get install -y php8.2 php8.2-curl php8.2-xml php8.2-mbstring
 ```
 
-*You may need to install the PHP PPA for certain versions of PHP*
+*On Ubuntu, you may need to add the PHP PPA for certain versions of PHP.*
 
 ```bash
 sudo add-apt-repository ppa:ondrej/php
