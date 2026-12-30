@@ -104,14 +104,30 @@ you can follow these [instructions](ansible_course_creation) to create a course 
    created first.  For more information: [Database Overview](/sysadmin/troubleshooting/database_overview)
 
 
-2. Run the [create_course.sh script](https://github.com/Submitty/Submitty/blob/master/sbin/create_course.sh)
+2. If the term is new, follow [Term Creation](term_creation) before creating the course.
+   Use that term's ID as `<SEMESTER>` in the commands below.
+
+
+3. If the head instructor is new to Submitty, create their account in the
+   top-level Submitty database. Use the same username as their Unix account.
+   For example, if the instructor's username is `smithj`, run:
+
+   ```
+   sudo /usr/local/submitty/sbin/adduser.py smithj
+   ```
+
+   Follow the prompts for the instructor's name and email address. The script
+   also prompts for a password when Submitty uses database authentication.
+
+
+4. Run the [create_course.sh script](https://github.com/Submitty/Submitty/blob/master/sbin/create_course.sh)
    to create each new course.  For example:
 
    ```
    sudo /usr/local/submitty/sbin/create_course.sh <SEMESTER> <COURSE> smithj <COURSE>_tas_www
    ```
 
-   This creates a course for the Fall 2016 semester, with course ID
+   This creates a course in `<SEMESTER>` with course ID
    `<COURSE>`, head instructor `smithj` and TA group
    `<COURSE>_tas_www`.
 
@@ -154,9 +170,9 @@ you can follow these [instructions](ansible_course_creation) to create a course 
    For more information: [Database Overview](/sysadmin/troubleshooting/database_overview)
 
 
-3. Add existing instructor(s) to the course database, and optionally add other 
-   types of users using the `adduser_course.py` helper script.
-   To add an existing instructor:
+5. Add the head instructor and any other instructors to the course using the
+   `adduser_course.py` helper script. You can also use it to add other types of users.
+   To add an instructor who already has a Submitty account:
 
    ```
    sudo /usr/local/submitty/sbin/adduser_course.py <INSTRUCTOR_USERNAME> <SEMESTER> <COURSE> --user_group 1
@@ -177,7 +193,7 @@ you can follow these [instructions](ansible_course_creation) to create a course 
      - `4` – Student  
 
 
-4. Create registration section(s):
+6. Create registration section(s):
 
    ```
    sudo su postgres
@@ -191,7 +207,7 @@ you can follow these [instructions](ansible_course_creation) to create a course 
    Submitty website._
 
 
-5. The instructor can add all other users (students, graders, other
+7. The instructor can add all other users (students, graders, other
    instructors) to the course by uploading a csv through the website.
 
 
